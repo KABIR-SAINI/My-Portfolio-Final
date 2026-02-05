@@ -8,7 +8,7 @@ exort function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, amount: 0.3 });
   
-  const aboutText = `Hey there! I'm Kabir Saini, a 16-year-old student currently navigating the exciting world of 11th grade. With a deep-rooted passion for technology, I'm fascinated by the dynamic realms of IT, artificial intelligence (AI), and computer science. Whether I'm participating in national-level coding competitions or diving into certification courses, I'm constantly expanding my expertise and honing my skills.
+  const aboutText = `Hey there! I'm Kabir Saini, a 17-year-old student currently navigating the exciting world of 11th grade. With a deep-rooted passion for technology, I'm fascinated by the dynamic realms of IT, artificial intelligence (AI), and computer science. Whether I'm participating in national-level coding competitions or diving into certification courses, I'm constantly expanding my expertise and honing my skills.
 
 From delving into AI algorithms to mastering programming languages, every challenge fuels my relentless pursuit of innovation. I'm driven by the belief that technology has the power to transform lives and solve complex problems. Despite my age, I'm eager to contribute to meaningful advancements in technology's ever-evolving landscape.
 
