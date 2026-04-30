@@ -12,7 +12,7 @@ export function EducationSection() {
     {
       id: 1,
       school: "Cambridge School Greater Noida",
-      degree: "Class VI-XI",
+      degree: "Class VI-XII",
       years: "5 years+",
       description: "Currently pursuing my education with a focus on technology and computer science."
     }
