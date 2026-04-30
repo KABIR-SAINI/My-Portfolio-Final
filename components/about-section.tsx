@@ -8,11 +8,11 @@ export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, amount: 0.3 });
   
-  const aboutText = `Hey there! I'm Kabir Saini, a 17-year-old student currently navigating the exciting world of 11th grade. With a deep-rooted passion for technology, I'm fascinated by the dynamic realms of IT, artificial intelligence (AI), and computer science. Whether I'm participating in national-level coding competitions or diving into certification courses, I'm constantly expanding my expertise and honing my skills.
+  const aboutText = `Hi, I am Kabir Saini. I am 17 years old and in 12th grade. I really love everything about technology. I enjoy exploring tech, writing code, and exploring the world of AI and innovation.
 
-From delving into AI algorithms to mastering programming languages, every challenge fuels my relentless pursuit of innovation. I'm driven by the belief that technology has the power to transform lives and solve complex problems. Despite my age, I'm eager to contribute to meaningful advancements in technology's ever-evolving landscape.
+My subjects are Physics, Chemistry, Mathematics, and Computer Science. I enjoy exploring every field of technology, from programming and hardware to circuits and electronics. I also like opening electronic gadgets to understand how they work, repairing them, and sometimes even creating something new out of them. Making my own projects and experimenting with ideas helps me learn how things work in real life.
 
-As I continue my journey through high school, my goal is to inspire others to explore the endless possibilities of technology and join me in shaping the future. Let's connect and collaborate to make a positive impact in the world through technology!`;
+I also have an interest in the stock market and enjoy keeping up with business and economic news. I like how companies grow, how markets work, and how technology is shaping the future of business.`;
   
   const contactInfo = [
     { icon: <Mail className="h-5 w-5 text-electric-blue" />, label: "Email", value: "gamerkabir2009@gmail.com" },
